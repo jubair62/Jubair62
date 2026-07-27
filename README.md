@@ -134,9 +134,9 @@ I am particularly interested in collaborating on publishable research that combi
 
 ## 📫 Connect with Me
 
-- **Email:** your.email@example.com
-- **GitHub:** https://github.com/yourusername
-- **LinkedIn:** https://linkedin.com/in/yourusername
+- **Email:** mdjubairalsadid@gmail.com
+- **GitHub:** https://github.com/jubair62
+- **LinkedIn:** https://www.linkedin.com/in/md-jubair-al-sadid/
 - **Google Scholar:** *(Coming Soon)*
 - **ORCID:** *(Coming Soon)*
 
