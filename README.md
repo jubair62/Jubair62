@@ -1,78 +1,145 @@
 # Md Jubair Al Sadid
 
-🎓 4th-Year B.Sc. in Computer Science & Engineering  
-🏫 United International University, Bangladesh  
-📊 CGPA: 3.97 / 4.00  
+🎓 **4th-Year B.Sc. in Computer Science & Engineering**  
+🏫 **United International University, Bangladesh**  
+📊 **CGPA:** 3.97 / 4.00  
 
-🔬 Aspiring AI Researcher | Machine Learning Enthusiast  
-
----
-
-## 🔎 Research Profile
-
-I am an undergraduate researcher with a strong academic record and a focused interest in Artificial Intelligence and Machine Learning. My primary goal is to pursue advanced research that contributes to the development of robust, interpretable, and socially impactful intelligent systems.
-
-My interests lie in developing reliable, efficient, and interpretable AI systems that address real-world challenges, particularly in data-driven decision-making and intelligent automation.
-
-I am particularly motivated by research problems that bridge theory and real-world applications, especially in data-centric AI and model interpretability.
+🔬 **Aspiring AI Researcher | Computer Vision & Vision-Language Models**
 
 ---
 
-## 🎯 Research Interests
+# 🔎 Research Profile
 
-- **Artificial Intelligence (AI)**  
-- **Machine Learning (ML)**  
-- **Deep Learning**  
-- **Computer Vision (CV)**
-- **Natural Language Processing (NLP)**
-- **Explainable AI (XAI)**
-- **Data-Driven Modeling & Analysis** 
-- **Trustworthy & Robust AI**
-- **Low-Resource AI Systems**
+I am an undergraduate researcher with a strong academic background and a growing research focus on **Vision-Language Models (VLMs)**, **Computer Vision**, and **Trustworthy Artificial Intelligence**. My long-term goal is to contribute to the development of reliable, interpretable, and robust multimodal AI systems capable of understanding complex real-world environments.
+
+My current research primarily investigates **hallucination in Vision-Language Models**, particularly within **traffic scene understanding**, where inaccurate visual reasoning can have significant real-world consequences. I am interested in designing lightweight, practical, and data-efficient methods that improve the factual reliability of multimodal models without requiring large-scale model training.
+
+Beyond VLMs, I remain interested in machine learning, deep learning, representation learning, explainability, and efficient AI systems for low-resource settings.
 
 ---
 
-## 🧠 Current Focus Areas
+# 🎯 Research Interests
 
-- Developing efficient learning representations for low-resource data  
-- Exploring subword tokenization and linguistic modeling for NLP 
-- Model optimization and generalization improvement for image classification    
-- Designing and evaluating deep learning architectures  
-- Investigating model interpretability and explainability techniques
-
----
-
-## 🛠️ Technical Competencies
-
-- **Programming:** Python  
-- **Frameworks & Tools:** PyTorch, TensorFlow, Scikit-learn  
-- **Core Skills:**  
-  - Model development and evaluation  
-  - Data preprocessing & feature engineering  
-  - Statistical analysis  
-  - Experimental design  
-  - Model Comparation & Benchmarking  
-  - Academic & Technical Writing  
-    
+- Artificial Intelligence (AI)
+- Machine Learning (ML)
+- Deep Learning
+- Computer Vision
+- Vision-Language Models (VLMs)
+- Multimodal Learning
+- Trustworthy & Robust AI
+- Hallucination Detection & Reduction
+- Vision-Language Grounding
+- Explainable AI (XAI)
 
 ---
 
-## 📈 Academic Highlights
+# 🧠 Current Research Focus
 
-- Consistently high academic performance (CGPA: 3.97/4.00)  
-- Strong foundation in Data Structures, Algorithms, and Mathematical Foundations of ML  
-- Experience implementing CNN architectures and transfer learning models  
-- Experience implementing transformer-based NLP architectures and fine-tuning pretrained language models
-- Worked on tokenization strategies and representation learning for low-resource languages
-
----
-
-## 🤝 Research Collaboration
-
-I am actively seeking research collaboration opportunities in AI/ML, particularly in areas that combine theoretical rigor with real-world applicability.
-
-📩 Open to working with research labs and supervisors on publishable research projects.
+- Hallucination reduction in Vision-Language Models
+- Trustworthy multimodal reasoning
+- Traffic scene understanding using image-based VLMs
+- Vision-language grounding and visual verification
+- Evaluation and benchmarking of VLM hallucinations
+- Developing lightweight verification frameworks for open-source VLMs
+- Dataset adaptation for VLM research
+- Experimental evaluation of multimodal foundation models
 
 ---
 
-> *"Research is creating new knowledge."* – Neil Armstrong
+# 🛠️ Technical Competencies
+
+## Programming
+
+- Python
+
+## Frameworks & Libraries
+
+- PyTorch
+- TensorFlow
+- Scikit-learn
+- Hugging Face Transformers
+
+## Core Skills
+
+- Deep Learning Model Development
+- Computer Vision
+- Vision-Language Model Fine-tuning
+- Transfer Learning
+- Experimental Design
+- Benchmark Evaluation
+- Dataset Preparation & Analysis
+- Data Preprocessing
+- Statistical Analysis
+- Academic & Technical Writing
+- Literature Review and Research Synthesis
+
+---
+
+# 🔬 Current Research Project
+
+## Hallucination Reduction in Vision-Language Models for Traffic Scene Understanding
+
+Current research activities include:
+
+- Studying hallucination benchmarks such as **POPE**, **AMBER**, **CHAIR**, **FaithScore**, and **HaELM**
+- Investigating grounding-based hallucination reduction techniques
+- Exploring lightweight verification modules for open-source VLMs
+- Evaluating image-based traffic datasets for multimodal reasoning
+- Reviewing recent literature from **CVPR, ICCV, ECCV, NeurIPS, ICLR, ACL, and EMNLP**
+
+---
+
+# 📈 Academic Highlights
+
+- **CGPA:** 3.97 / 4.00
+- Strong foundation in Machine Learning, Deep Learning, Algorithms, and Mathematics
+- Experience implementing CNNs and transfer learning architectures
+- Experience with transformer-based NLP models and pretrained language models
+- Conducted research on representation learning and tokenization for low-resource languages
+- Extensive literature review in Vision-Language Models and Trustworthy AI
+- Experience reproducing and evaluating state-of-the-art research methods
+
+---
+
+# 📚 Research Areas Explored
+
+- Vision-Language Models
+- Hallucination Evaluation
+- Hallucination Reduction
+- Vision-Language Grounding
+- Compositional Reasoning
+- Robust AI
+- Low-Resource AI
+- Explainable AI
+- Representation Learning
+- Computer Vision
+
+---
+
+# 🤝 Research Collaboration
+
+I am actively seeking research collaboration opportunities in:
+
+- Vision-Language Models
+- Trustworthy AI
+- Computer Vision
+- Multimodal Learning
+- Machine Learning
+
+I am particularly interested in collaborating on publishable research that combines methodological novelty with practical real-world applications.
+
+📩 **Open to collaborations with research laboratories, faculty members, and graduate researchers.**
+
+---
+
+## 📫 Connect with Me
+
+- **Email:** your.email@example.com
+- **GitHub:** https://github.com/yourusername
+- **LinkedIn:** https://linkedin.com/in/yourusername
+- **Google Scholar:** *(Coming Soon)*
+- **ORCID:** *(Coming Soon)*
+
+---
+
+> *"Research is creating new knowledge."* — **Neil Armstrong**
