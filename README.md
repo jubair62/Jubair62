@@ -2,7 +2,7 @@
 
 🎓 **4th-Year B.Sc. in Computer Science & Engineering**  
 🏫 **United International University, Bangladesh**  
-📊 **CGPA:** 3.97 / 4.00  
+📊 **CGPA:** 3.98 / 4.00  
 
 🔬 **Aspiring AI Researcher | Computer Vision & Vision-Language Models**
 
@@ -91,7 +91,7 @@ Current research activities include:
 
 # 📈 Academic Highlights
 
-- **CGPA:** 3.97 / 4.00
+- **CGPA:** 3.98 / 4.00
 - Strong foundation in Machine Learning, Deep Learning, Algorithms, and Mathematics
 - Experience implementing CNNs and transfer learning architectures
 - Experience with transformer-based NLP models and pretrained language models
@@ -137,8 +137,8 @@ I am particularly interested in collaborating on publishable research that combi
 - **Email:** mdjubairalsadid@gmail.com
 - **GitHub:** https://github.com/jubair62
 - **LinkedIn:** https://www.linkedin.com/in/md-jubair-al-sadid/
+- **ORCID:** https://orcid.org/0009-0007-8303-8467
 - **Google Scholar:** *(Coming Soon)*
-- **ORCID:** *(Coming Soon)*
 
 ---
 
